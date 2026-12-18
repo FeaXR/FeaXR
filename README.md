@@ -5,7 +5,7 @@ ERP, embedded systems & cloud: from the circuit board to the product roadmap.
  
 ## What I do
  
-- **Now:** Project Manager at an early-stage startup in Budapest, leading a developer team. Finishing an M.Sc. in Engineering Management at MATE University (January 2027).
+- **Now:** Project Manager at an early-stage startup in Budapest, leading a developer team. Just finished my M.Sc. in Engineering Management at MATE University.
 - **Before:** Senior Software Engineer on the iScala ERP at Epicor. I worked on cloud migration, third-party integrations and product direction, and introduced AI-assisted development to the team.
 - **Earlier:** Industrial automation and warehouse management software at Auware Engineering, and embedded/automotive research at Óbuda University (electric bus retrofit, data loggers, OBD devices, gearshift systems). Three peer-reviewed papers on electric bus energy optimization.
  
